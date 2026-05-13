@@ -1,0 +1,85 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    long keyNumber = 792880668;
+    int phoneNumber[3];
+    int i = 0;
+
+    // filling numbers
+    do
+    {
+        cout << "Enter your phone number" << endl;
+        cin >> phoneNumber[i];
+        /** \brief /**< /**<  */ */
+         *
+         * \param
+         * \param
+         * \return
+         *
+         */
+        /** \brief
+         *
+         * \param
+         * \param
+         * \return
+         *
+         */
+        /** \brief
+         *
+         * \param
+         * \param
+         * \return
+         *
+         */
+        /** \brief
+         *
+         * \param
+         * \param
+         * \return
+         *
+         */
+        /** \brief
+         *
+         * \param
+         * \param
+         * \return
+         *
+         */
+        /** \brief
+         *
+         * \param
+         * \param
+         * \return
+         *
+         */
+        /** \brief
+         *
+         * \param
+         * \param
+         * \return
+         *
+         */
+        /** \brief /**<  */
+         *
+         * \param
+         * \param
+         * \return
+         *
+         */
+        i=i+1;
+
+    } while(i<3);
+
+    // linear search
+    for(i = 0; i < 3; i++)
+    {
+        if(phoneNumber[i] == keyNumber)
+        {
+            cout << "Number Found";
+        }
+    }
+
+    return 0;
+}
